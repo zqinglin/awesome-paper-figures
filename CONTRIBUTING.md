@@ -1,11 +1,25 @@
-# 投稿说明
+# Contributing · 投稿说明
 
-欢迎推荐学术论文中适合参考的 teaser、问题动机图和方法图。请在投稿中提供：
+[English](#english) · [中文](#中文)
 
-- 研究方向及细分领域；
-- 论文标题、会议和年份；尚未确认录取时标注 arXiv 及年份；
-- 图号及论文链接；
-- 图的类型，例如问题动机、方法总览；
-- 一至三个简短客观的画法标签，例如「轨迹对比」「三栏布局」「流程示意」。
+## English
 
-一张图对应表格中的一行。请核对链接、图号和会议信息；公开索引不上传论文截图或复制 caption。
+Recommend a teaser, motivation figure, or method diagram by providing:
+
+- Research area and paper title;
+- Conference and year, or **arXiv** and year when the venue is unverified;
+- Figure number and a link to the paper;
+- Figure purpose and one to three short, objective visual tags.
+
+Use one row per figure. Please check the source, figure number, and venue. The public index links to papers and does not upload paper screenshots or reproduce captions.
+
+## 中文
+
+欢迎推荐 teaser、问题动机图和方法图，请提供：
+
+- 研究方向和论文标题；
+- 会议与年份；未确认会议时标注 **arXiv** 和年份；
+- 图号与论文链接；
+- 图的类型，以及一至三个简短客观的画法标签。
+
+一张图对应一行。请核对来源、图号与会议信息；公开索引只链接论文，不上传截图或复制 caption。
