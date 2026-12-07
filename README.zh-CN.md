@@ -2,7 +2,7 @@
 
 # Awesome Paper Figures
 
-**精选 AI 论文配图参考索引。**  
+**精选 AI 论文配图参考索引。**<br>
 为问题表达、方法讲解和视觉叙事寻找灵感。
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [参与贡献](CONTRIBUTING.md)
@@ -14,6 +14,12 @@
 </div>
 
 ---
+
+## 精选一览
+
+<table><tr><td width="50%"><img src="assets/showcase/kabb-fig2.png" alt="KABB 多智能体协作示意图" /></td><td width="50%"><img src="assets/showcase/harness-s-fig2.jpg" alt="Harness-S 演化与训练示意图" /></td></tr></table>
+
+<sub>左：[KABB，Figure 2](https://arxiv.org/abs/2502.07350v2) — Jusheng Zhang、Zimeng Huang、Yijia Fan、Ningyuan Liu、Mingyan Li、Zhuojie Yang、Jiawei Yao、Jian Wang、Keze Wang。右：[Harness-S，Figure 2](https://arxiv.org/abs/2611.04277v1) — Kangning Zhang、Wenxiang Jiao、Bowen Fang、Shuai Shao、Jiachen Zhu、Rong Shan、Shijian Wang、Hao Wang、Yuan Lu、Weiwen Liu、Weinan Zhang。均采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；图片从论文裁出，KABB 保留 caption，Harness-S 未包含 caption。作者未表示对本项目的认可。</sub>
 
 ## 浏览
 
@@ -48,4 +54,4 @@
 
 ## 来源与版权
 
-本索引链接至论文原文，不转载论文图片。图片版权归原作者或相应权利人所有。本地参考图的许可核查记录见[版权核查](版权核查.md)。
+索引链接至论文原文；首页精选图片依据各自许可转载并注明出处，其余论文图片不在公开仓库转载。图片版权归原作者或相应权利人所有。本地参考图的许可核查记录见[版权核查](版权核查.md)。

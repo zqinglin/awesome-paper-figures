@@ -2,7 +2,7 @@
 
 # Awesome Paper Figures
 
-**A curated index of inspiring figures from AI research papers.**  
+**A curated index of inspiring figures from AI research papers.**<br>
 Find ideas for communicating a problem, explaining a method, or telling a visual story.
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
@@ -14,6 +14,12 @@ Find ideas for communicating a problem, explaining a method, or telling a visual
 </div>
 
 ---
+
+## A glimpse inside
+
+<table><tr><td width="50%"><img src="assets/showcase/kabb-fig2.png" alt="KABB multi-agent coordination diagram" /></td><td width="50%"><img src="assets/showcase/harness-s-fig2.jpg" alt="Harness-S evolution and agent training diagram" /></td></tr></table>
+
+<sub>Left: [KABB, Figure 2](https://arxiv.org/abs/2502.07350v2) — Jusheng Zhang, Zimeng Huang, Yijia Fan, Ningyuan Liu, Mingyan Li, Zhuojie Yang, Jiawei Yao, Jian Wang, Keze Wang. Right: [Harness-S, Figure 2](https://arxiv.org/abs/2611.04277v1) — Kangning Zhang, Wenxiang Jiao, Bowen Fang, Shuai Shao, Jiachen Zhu, Rong Shan, Shijian Wang, Hao Wang, Yuan Lu, Weiwen Liu, Weinan Zhang. Both: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from the respective papers; the original caption is retained for KABB and omitted for Harness-S. No endorsement implied.</sub>
 
 ## Explore
 
@@ -48,4 +54,4 @@ Have a figure worth sharing? Suggest a paper and figure number, its research are
 
 ## Attribution
 
-This index links to original papers and does not redistribute their figures. Copyright in each figure remains with its respective rights holder. See [the license review](版权核查.md) for notes on the locally collected references.
+The index links to original papers. The showcase reproduces the credited figures under their stated licenses; other paper figures are not redistributed. Copyright in each figure remains with its respective rights holder. See [the license review](版权核查.md) for notes on the locally collected references.
