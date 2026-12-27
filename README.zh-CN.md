@@ -7,7 +7,7 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [参与贡献](CONTRIBUTING.md)
 
-[![收录图数](https://img.shields.io/badge/figures-7-4263eb?style=flat-square)](#配图索引)
+[![收录图数](https://img.shields.io/badge/figures-8-4263eb?style=flat-square)](#配图索引)
 [![研究方向](https://img.shields.io/badge/topics-CV%20%7C%20Agent-0d9488?style=flat-square)](#配图索引)
 [![欢迎贡献](https://img.shields.io/badge/contributions-welcome-f59e0b?style=flat-square)](CONTRIBUTING.md)
 
@@ -40,6 +40,7 @@
 | **Image-First Video Encoding** | arXiv 2026 | 1 | 概念示意 | 视频帧 · 局部放大 | [论文 v3](https://arxiv.org/html/2610.06616v3) |
 | **Image-First Video Encoding** | arXiv 2026 | 2 | 方法与结果 | 流程示意 · 性能对比 | [论文 v3](https://arxiv.org/html/2610.06616v3) |
 | **Image-First Video Encoding** | arXiv 2026 | 3 | 方法对比 | 三路对比 · 流程示意 | [论文 v3](https://arxiv.org/html/2610.06616v3) |
+| **QASK-Edit** | arXiv 2026 | 2 | 方法总览 | 三阶段流程 · 色块编码 | [论文](https://arxiv.org/abs/2611.20704) |
 
 ### 智能体与强化学习
 

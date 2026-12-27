@@ -7,7 +7,7 @@ Find ideas for communicating a problem, explaining a method, or telling a visual
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
 
-[![Figures](https://img.shields.io/badge/figures-7-4263eb?style=flat-square)](#figure-index)
+[![Figures](https://img.shields.io/badge/figures-8-4263eb?style=flat-square)](#figure-index)
 [![Topics](https://img.shields.io/badge/topics-CV%20%7C%20Agent-0d9488?style=flat-square)](#figure-index)
 [![Contributions welcome](https://img.shields.io/badge/contributions-welcome-f59e0b?style=flat-square)](CONTRIBUTING.md)
 
@@ -40,6 +40,7 @@ Each row points to a **specific figure** in the paper. Tags describe its visual 
 | **Image-First Video Encoding** | arXiv 2026 | 1 | Concept | Video frames · Detail insets | [Paper v3](https://arxiv.org/html/2610.06616v3) |
 | **Image-First Video Encoding** | arXiv 2026 | 2 | Method & results | Pipeline · Performance comparison | [Paper v3](https://arxiv.org/html/2610.06616v3) |
 | **Image-First Video Encoding** | arXiv 2026 | 3 | Method comparison | Three-way comparison · Pipeline | [Paper v3](https://arxiv.org/html/2610.06616v3) |
+| **QASK-Edit** | arXiv 2026 | 2 | Method overview | Three-stage pipeline · Color-coded blocks | [Paper](https://arxiv.org/abs/2611.20704) |
 
 ### Agents & Reinforcement Learning
 
