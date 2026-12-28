@@ -59,6 +59,11 @@
 | **KABB** | ICML 2025 | 2 | 方法总览 | 拟物插画 · 分层结构 | [论文](https://arxiv.org/abs/2502.07350) |
 | **Harness-S** | arXiv 2026 | 2 | 方法总览 | 三栏布局 · 流程示意 | [论文](https://arxiv.org/abs/2611.04277) |
 
+## 友情链接
+
+- [CodeArtist](https://github.com/sirujiang/CodeArtist) · [@sirujiang](https://github.com/sirujiang)　用代码绘制插画。[科研绘图分支](https://github.com/sirujiang/CodeArtist/tree/research)提供科研图标和彩铅等手绘风格。
+- [figure-skill](https://github.com/zqinglin/figure-skill) · [@zqinglin](https://github.com/zqinglin)　根据实验数据选择合适的图表，使用 Matplotlib 统一论文图表的配色、字体与版式。
+
 ## 参与贡献
 
 发现值得参考的图？欢迎推荐论文和图号，并注明研究方向及简短的画法标签。投稿格式见 [CONTRIBUTING.md](CONTRIBUTING.md)。

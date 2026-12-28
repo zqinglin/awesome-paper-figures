@@ -59,6 +59,11 @@ Each row points to a **specific figure** in the paper. Tags describe its visual 
 | **KABB** | ICML 2025 | 2 | Method overview | Character illustration · Layered structure | [Paper](https://arxiv.org/abs/2502.07350) |
 | **Harness-S** | arXiv 2026 | 2 | Method overview | Three columns · Pipeline | [Paper](https://arxiv.org/abs/2611.04277) |
 
+## Related Projects
+
+- [CodeArtist](https://github.com/sirujiang/CodeArtist) by [@sirujiang](https://github.com/sirujiang) — Create illustrations in code. Its [research branch](https://github.com/sirujiang/CodeArtist/tree/research) includes scientific icons and hand-drawn styles.
+- [figure-skill](https://github.com/zqinglin/figure-skill) by [@zqinglin](https://github.com/zqinglin) — Choose a chart for your data and apply publication-ready palettes, typography, and layout settings in Matplotlib.
+
 ## Contribute
 
 Have a figure worth sharing? Suggest a paper and figure number, its research area, and a few concise visual tags. See [CONTRIBUTING.md](CONTRIBUTING.md) for the format.
