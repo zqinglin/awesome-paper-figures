@@ -5,7 +5,7 @@
 **A curated index of inspiring figures from AI research papers.**<br>
 Find ideas for communicating a problem, explaining a method, or telling a visual story.
 
-[English](README.md) · [简体中文](README.zh-CN.md) · [Contribute](CONTRIBUTING.md)
+[English](README.md) · [简体中文](README.zh-CN.md) · [Paper Figure Design](#paper-figure-design) · [Contribute](CONTRIBUTING.md)
 
 [![Figures](https://img.shields.io/badge/figures-8-4263eb?style=flat-square)](#figure-index)
 [![Topics](https://img.shields.io/badge/topics-CV%20%7C%20Agent-0d9488?style=flat-square)](#figure-index)
@@ -20,6 +20,16 @@ Find ideas for communicating a problem, explaining a method, or telling a visual
 <table><tr><td width="50%"><img src="assets/showcase/kabb-fig2.png" alt="KABB multi-agent coordination diagram" /></td><td width="50%"><img src="assets/showcase/harness-s-fig2.jpg" alt="Harness-S evolution and agent training diagram" /></td></tr></table>
 
 <sub>Left: [KABB, Figure 2](https://arxiv.org/abs/2502.07350v2) — Jusheng Zhang, Zimeng Huang, Yijia Fan, Ningyuan Liu, Mingyan Li, Zhuojie Yang, Jiawei Yao, Jian Wang, Keze Wang. Right: [Harness-S, Figure 2](https://arxiv.org/abs/2611.04277v1) — Kangning Zhang, Wenxiang Jiao, Bowen Fang, Shuai Shao, Jiachen Zhu, Rong Shan, Shijian Wang, Hao Wang, Yuan Lu, Weiwen Liu, Weinan Zhang. Both: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped from the respective papers; the original caption is retained for KABB and omitted for Harness-S. No endorsement implied.</sub>
+
+## Paper Figure Design
+
+Use the [Paper Figure Design skill](skills/paper-figure-design/SKILL.md) to turn a manuscript section and selected references into an editable figure. In collaborative mode, choose the references and then the composition. The agent draws, compares revisions, and checks the figure at publication size. You can also request a critique or delegate the full process.
+
+**Try it in Codex.** Copy the entire [paper-figure-design directory](skills/paper-figure-design) into `~/.agents/skills/`, including `references/`. Restart Codex if the skill does not appear. The skill provides design guidance. Rendering and export depend on your available drawing tools.
+
+> $paper-figure-design Read Section 4 of my survey. Show me three visually distinct references for comparing communication methods. I like the character illustrations in KABB. Let's discuss the layout before drawing.
+
+[Composition and scientific reasoning](skills/paper-figure-design/references/design.md) · [Illustration and typography](skills/paper-figure-design/references/illustration.md) · [Review and print checks](skills/paper-figure-design/references/evaluation.md)
 
 ## Explore
 
